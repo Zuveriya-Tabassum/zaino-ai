@@ -1,0 +1,40 @@
+{
+  "local": {
+    "enabled": true,
+    "base_url": "http://localhost:11434",
+    "model": "llama3.2",
+    "vision_model": "llama3.2-vision"
+  },
+  "cloud": {
+    "enabled": true,
+    "base_url": "https://ollama.com",
+    "model": "gpt-oss:120b",
+    "api_key": ""
+  },
+  "gemini": {
+    "enabled": true,
+    "model": "gemini-2.0-flash",
+    "api_key": ""
+  },
+  "voice": {
+    "language": "en-US",
+    "transcribe": "auto",
+    "speak_answers": true,
+    "source": "system",
+    "device": "",
+    "energy_threshold": 0.006,
+    "silence_seconds": 0.9
+  },
+  "assistant": {
+    "auto_answer": true,
+    "answer_language": "English",
+    "preferred": "local",
+    "context_files": []
+  },
+  "ui": {
+    "opacity": 0.97,
+    "width": 640,
+    "height": 620,
+    "overlay": true
+  }
+}
